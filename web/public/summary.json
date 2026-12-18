@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-18T08:18:50.948273+00:00",
+  "total": 214415.0,
+  "by_category": [
+    {
+      "category": "Rent",
+      "sum": 135000.0,
+      "count": 9,
+      "mean": 15000.0
+    },
+    {
+      "category": "Food",
+      "sum": 35840.0,
+      "count": 18,
+      "mean": 1991.111111111111
+    },
+    {
+      "category": "Shopping",
+      "sum": 18397.0,
+      "count": 10,
+      "mean": 1839.7
+    },
+    {
+      "category": "Travel",
+      "sum": 18230.0,
+      "count": 13,
+      "mean": 1402.3076923076924
+    },
+    {
+      "category": "Subscriptions",
+      "sum": 4808.0,
+      "count": 12,
+      "mean": 400.6666666666667
+    },
+    {
+      "category": "Uncategorized",
+      "sum": 2140.0,
+      "count": 2,
+      "mean": 1070.0
+    }
+  ],
+  "by_month": [
+    {
+      "month": "2026-07",
+      "total": 41456.0
+    },
+    {
+      "month": "2026-08",
+      "total": 54567.0
+    },
+    {
+      "month": "2026-09",
+      "total": 39576.0
+    },
+    {
+      "month": "2026-10",
+      "total": 50998.0
+    },
+    {
+      "month": "2026-11",
+      "total": 27818.0
+    }
+  ],
+  "outliers": [
+    {
+      "date": "2026-08-14",
+      "description": "Birthday party catering",
+      "category": "Food",
+      "amount": 9000.0,
+      "z": 2.27
+    },
+    {
+      "date": "2026-08-15",
+      "description": "Flight to Delhi",
+      "category": "Travel",
+      "amount": 5200.0,
+      "z": 2.41
+    },
+    {
+      "date": "2026-10-15",
+      "description": "Weekend food order",
+      "category": "Food",
+      "amount": 8700.0,
+      "z": 2.17
+    },
+    {
+      "date": "2026-10-17",
+      "description": "Flight to Mumbai",
+      "category": "Travel",
+      "amount": 4800.0,
+      "z": 2.16
+    },
+    {
+      "date": "2026-11-08",
+      "description": "Catering for office party",
+      "category": "Food",
+      "amount": 8900.0,
+      "z": 2.24
+    }
+  ],
+  "forecast_next_month": 33629.5
+}
